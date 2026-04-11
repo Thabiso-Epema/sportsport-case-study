@@ -110,6 +110,5 @@ Three short videos walking through the app with real tournament data:
 
 - **GitHub:** [github.com/carefulCamel61097](https://github.com/carefulCamel61097)
 - **Email:** [sportsport.app.cnx@gmail.com](mailto:sportsport.app.cnx@gmail.com)
-- **LinkedIn:** [YOUR_LINKEDIN]
 - **Web app:** [sportsport.web.app](https://sportsport.web.app)
 - **Landing page:** [sportsportapp.com](https://sportsportapp.com)
